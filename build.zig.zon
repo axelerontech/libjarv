@@ -1,0 +1,15 @@
+.{
+    .name = .libjarv,
+    .version = "0.1.0",
+    .fingerprint = 0xa492fa5d9da08c74,
+    .minimum_zig_version = "0.17.1",
+    .dependencies = .{},
+    .paths = .{
+        "LICENSE",
+        "README.md",
+        "build.zig",
+        "build.zig.zon",
+        "include",
+        "src",
+    },
+}
